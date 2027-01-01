@@ -1,0 +1,16 @@
+203.0.113.10 - - [10/May/2024:13:00:00 +0000] "GET /api/v1/users HTTP/1.1" 200 1234 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)"
+203.0.113.10 - - [10/May/2024:13:00:01 +0000] "GET /api/v1/users HTTP/1.1" 200 1234 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)"
+203.0.113.10 - - [10/May/2024:13:00:02 +0000] "GET /api/v1/users HTTP/1.1" 200 1234 "https://example.com/a b" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)"
+203.0.113.10 - alice [10/May/2024:13:00:03 +0000] "POST /api/v1/users HTTP/1.1" 201 12 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)"
+203.0.113.10 - - [10/May/2024:13:00:04 +0000] "GET /search?q=nginx&page=2 HTTP/2.0" 200 99 "-" "curl/8.0.1"
+203.0.113.20 - - [10/May/2024:13:00:05 +0000] "GET /search?q=nginx&page=2 HTTP/2.0" 200 99 "-" "curl/8.0.1"
+203.0.113.20 - - [10/May/2024:13:00:06 +0000] "GET /search?q=nginx&page=2 HTTP/2.0" 304 0 "-" "curl/8.0.1"
+203.0.113.20 - bob smith [10/May/2024:13:00:07 +0000] "GET /search?q=bash HTTP/1.1" 404 0 "-" "Agent \"quoted\" v1"
+203.0.113.20 - - [10/May/2024:13:00:08 +0000] "GET /missing HTTP/1.1" 404 0 "-" "Agent \"quoted\" v1"
+2001:db8::1 - - [10/May/2024:13:00:09 +0000] "GET /missing HTTP/1.1" 404 0 "-" "Googlebot/2.1"
+2001:db8::1 - - [10/May/2024:13:00:10 +0000] "GET /only-once HTTP/1.1" 500 0 "-" "-"
+198.51.100.7 - - [10/May/2024:13:00:11 +0000] "-" 400 0 "-" "-"
+this line is not a log entry
+198.51.100.8 - - [10/May/2024:13:00:12 +0000] "GET /truncated HTTP/1.1" 200
+198.51.100.9 - - [10/May/2024:13:00:13 +0000] "GET /no-status HTTP/1.1"  12 "-" "curl/8.0.1"
+198.51.100.9 - - [10/May/2024:13:00:14 +0000] "GET /unterminated HTTP/1.1" 200 12 "-" "curl/8.0.1

@@ -1,0 +1,9 @@
+# Logs may contain personal data: only the public samples are tracked.
+*.log
+!data/nginx-access.log
+!tests/fixtures/*.log
+
+*.tmp
+*.swp
+*~
+.DS_Store
